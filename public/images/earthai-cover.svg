@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="60%" stop-color="#0B0D14"/>
+      <stop offset="100%" stop-color="#0E0B18"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0.22" cy="0.25" r="0.52">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0.82" cy="0.72" r="0.48">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="co2" x1="120" y1="450" x2="1080" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="co2Fill" x1="0" y1="260" x2="0" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="no2" x1="120" y1="500" x2="1080" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FCD34D"/>
+    </linearGradient>
+    <pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M 52 0 L 0 0 0 52" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect width="1200" height="720" fill="url(#grid)"/>
+  <rect width="1200" height="720" fill="url(#g1)"/>
+  <rect width="1200" height="720" fill="url(#g2)"/>
+
+  <rect x="56" y="48" width="1088" height="624" rx="28" fill="#0B0E16" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <rect x="92" y="88" width="196" height="32" rx="16" fill="#8B5CF6" fill-opacity="0.14" stroke="#8B5CF6" stroke-opacity="0.4"/>
+  <text x="190" y="109" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" text-anchor="middle" letter-spacing="1.8">EARTHAI · FORECAST</text>
+  <text x="92" y="170" fill="#F4F5F7" font-family="system-ui, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">CO₂ &amp; NO₂ Forecasting System</text>
+  <text x="92" y="206" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="18">ML Regression Models · Satellite &amp; Sensor Datasets · Predictive Analytics</text>
+
+  <g transform="translate(824, 92)">
+    <rect width="132" height="74" rx="18" fill="#111420" stroke="#8B5CF6" stroke-opacity="0.32"/>
+    <text x="20" y="29" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">SERIES 01</text>
+    <text x="20" y="56" fill="#C4B5FD" font-family="system-ui, sans-serif" font-size="22" font-weight="700">CO₂</text>
+  </g>
+  <g transform="translate(972, 92)">
+    <rect width="132" height="74" rx="18" fill="#111420" stroke="#F59E0B" stroke-opacity="0.32"/>
+    <text x="20" y="29" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">SERIES 02</text>
+    <text x="20" y="56" fill="#FCD34D" font-family="system-ui, sans-serif" font-size="22" font-weight="700">NO₂</text>
+  </g>
+
+  <rect x="92" y="244" width="1012" height="314" rx="22" fill="#07090E" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-dasharray="5 9">
+    <line x1="132" y1="306" x2="1064" y2="306"/>
+    <line x1="132" y1="376" x2="1064" y2="376"/>
+    <line x1="132" y1="446" x2="1064" y2="446"/>
+    <line x1="132" y1="516" x2="1064" y2="516"/>
+  </g>
+
+  <path d="M132 456 C220 432, 290 400, 360 412 C432 424, 510 342, 588 352 C664 362, 734 300, 814 316 C892 332, 982 276, 1064 288 L1064 522 L132 522 Z" fill="url(#co2Fill)"/>
+  <path d="M132 456 C220 432, 290 400, 360 412 C432 424, 510 342, 588 352 C664 362, 734 300, 814 316 C892 332, 982 276, 1064 288" stroke="url(#co2)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M132 492 C230 478, 300 488, 392 448 C484 408, 562 432, 654 398 C746 364, 832 402, 922 356 C986 326, 1026 338, 1064 328" stroke="url(#no2)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="9 6"/>
+
+  <circle cx="360" cy="412" r="6" fill="#A78BFA"/>
+  <circle cx="588" cy="352" r="6" fill="#8B5CF6"/>
+  <circle cx="814" cy="316" r="9" fill="#07090E" stroke="#38BDF8" stroke-width="4"/>
+  <circle cx="1064" cy="288" r="6" fill="#38BDF8"/>
+  <circle cx="654" cy="398" r="5.5" fill="#F59E0B"/>
+  <circle cx="922" cy="356" r="5.5" fill="#FCD34D"/>
+
+  <line x1="814" y1="264" x2="814" y2="538" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <rect x="828" y="264" width="122" height="24" rx="12" fill="#38BDF8" fill-opacity="0.14"/>
+  <text x="889" y="280" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="1.4">PREDICTIVE</text>
+
+  <g transform="translate(92, 588)" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">
+    <rect width="94" height="36" rx="18" fill="#131722" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="47" y="22.5" text-anchor="middle">Python</text>
+    <rect x="106" width="124" height="36" rx="18" fill="#131722" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="168" y="22.5" text-anchor="middle">TensorFlow</text>
+    <rect x="242" width="102" height="36" rx="18" fill="#131722" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="293" y="22.5" text-anchor="middle">PyTorch</text>
+    <rect x="356" width="104" height="36" rx="18" fill="#131722" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="408" y="22.5" text-anchor="middle">React.js</text>
+    <rect x="472" width="100" height="36" rx="18" fill="#131722" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="522" y="22.5" text-anchor="middle">Node.js</text>
+    <rect x="584" width="114" height="36" rx="18" fill="#131722" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="641" y="22.5" text-anchor="middle">REST APIs</text>
+  </g>
+</svg>
